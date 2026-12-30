@@ -1,6 +1,6 @@
 # phasefieldx/__init__.py
 
-__version__ = "0.4.1"
+__version__ = "0.5.0"
 __author__ = "Miguel Castillón"
 __email__ = "miguel.research@pm.me"
 __license__ = "MIT"
